@@ -11,7 +11,7 @@ A smart rain gauge that measures how many millimetres of rain have fallen and, t
 
 ## 📚 Contents
 
-- [Purpose](#purpose)
+- [Project Description](#project-description)
 - [How it works](#operation)
 - [Technology and engineering decisions](#technology)
 - [Project structure](#structure)
@@ -21,7 +21,7 @@ A smart rain gauge that measures how many millimetres of rain have fallen and, t
 - [Authors and contributions](#authors)
 - [Future work](#future)
 
-<a id="purpose"></a>
+<a id="project-description"></a>
 ## 🎯 Project Description
 
 This was the **first of my smart-home projects**. A normal irrigation timer waters the garden even right after a storm, which wastes water and soaks the lawn.
